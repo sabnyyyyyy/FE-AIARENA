@@ -1,0 +1,5 @@
+/* Base index.css reset. All visual styles are declared in src/styles/globals.css */
+body {
+  margin: 0;
+  background: #09090B;
+}
